@@ -1,0 +1,99 @@
+// app/track/data.ts
+
+export type TrackingStatus =
+  | "processed"
+  | "shipped"
+  | "transit"
+  | "arrived";
+
+export interface TrackingHistory {
+  title: string;
+  description: string;
+  date: string;
+  time: string;
+  icon: string;
+  badge?: string;
+}
+
+export interface Shipment {
+  trackingId: string;
+  expectedDelivery: string;
+
+  origin: string;
+  destination: string;
+  weight: string;
+
+  currentStatus: TrackingStatus;
+
+  history: TrackingHistory[];
+}
+
+export const shipments: Record<string, Shipment> = {
+  "CRGZ-8829100": {
+    trackingId: "CRGZ-8829100",
+
+    expectedDelivery: "Oct 28, 2026",
+
+    origin: "Shanghai, China",
+    destination: "Jakarta, Indonesia",
+    weight: "2,500 KG",
+
+    currentStatus: "transit",
+
+    history: [
+      {
+        title: "In Transit (Ocean)",
+        description:
+          "Vessel departed from Port of Shanghai. Currently in transit to Jakarta.",
+        date: "Oct 24",
+        time: "11:00",
+        icon: "ship",
+        badge: "Ocean Freight",
+      },
+      {
+        title: "Departure from Origin",
+        description:
+          "Shipment has left the origin facility and is en route to the port.",
+        date: "Oct 21",
+        time: "14:15",
+        icon: "truck",
+      },
+      {
+        title: "Package Received",
+        description: "Shipment received at Shanghai Origin Facility.",
+        date: "Oct 20",
+        time: "09:30",
+        icon: "box",
+      },
+    ],
+  },
+
+  "CRGZ-9938112": {
+    trackingId: "CRGZ-9938112",
+
+    expectedDelivery: "Nov 02, 2026",
+
+    origin: "Hamburg, Germany",
+    destination: "Lagos, Nigeria",
+    weight: "820 KG",
+
+    currentStatus: "shipped",
+
+    history: [
+      {
+        title: "Shipment Dispatched",
+        description: "Cargo departed Hamburg warehouse.",
+        date: "Oct 30",
+        time: "08:20",
+        icon: "truck",
+      },
+      {
+        title: "Shipment Processed",
+        description: "Package processed and ready for dispatch.",
+        date: "Oct 29",
+        time: "16:30",
+        icon: "box",
+      },
+    ],
+  },
+};

@@ -62,13 +62,13 @@ export default function Header() {
             <nav className="main-nav">
               <ul className="nav-menu">
                 <li className="has-child"><Link href="/" className="nav-link">Home</Link>
-                  <ul>
+                  {/* <ul>
                     <li><Link href="/">Home Default</Link></li>
                     <li><Link href="/home-video">Home Video</Link></li>
                     <li><Link href="/home-slider">Home Slider</Link></li>
                     <li><Link href="/home-split">Home Split Screen</Link></li>
                     <li><Link href="/home-centered">Home Centered</Link></li>
-                  </ul>
+                  </ul> */}
                 </li>
                 <li className="has-child"><Link href="/services" className="nav-link">Services</Link>
                   <ul>
@@ -79,11 +79,11 @@ export default function Header() {
                     <li><Link href="/service-details-customs">Customs Clearance</Link></li>
                   </ul>
                 </li>
-                <li className="has-child"><Link href="/tracking" className="nav-link">Tracking</Link>
-                  <ul>
+                <li className="has-child"><Link href="/track" className="nav-link">Tracking</Link>
+                  {/* <ul>
                     <li><Link href="/tracking">Tracking Default</Link></li>
                     <li><Link href="/tracking-alt">Tracking 2</Link></li>
-                  </ul>
+                  </ul> */}
                 </li>
                 <li className="has-child"><Link href="/about" className="nav-link">Company</Link>
                   <ul>
@@ -94,12 +94,12 @@ export default function Header() {
                     <li><Link href="/faq">FAQ</Link></li>
                   </ul>
                 </li>
-                <li className="has-child"><Link href="/blog" className="nav-link">Blog</Link>
+                {/* <li className="has-child"><Link href="/blog" className="nav-link">Blog</Link>
                   <ul>
                     <li><Link href="/blog">Blog List</Link></li>
                     <li><Link href="/blog-details">Blog Details</Link></li>
                   </ul>
-                </li>
+                </li> */}
                 <li><Link href="/contact" className="nav-link">Contact</Link></li>
               </ul>
             </nav>

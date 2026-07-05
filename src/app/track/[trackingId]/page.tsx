@@ -2,21 +2,51 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 
+import { notFound } from "next/navigation";
+import { shipments } from "../data";
+
+
 export const metadata: Metadata = {
-  title: "Track Shipment (Alternative) - Cargonz Logistics",
+  title: "Track Shipment - Cargonz Logistics",
   description: "Cargonz - Transportation & Logistics NextJs Template",
 };
 
-export default function Page() {
+interface Props {
+  params: Promise<{
+    trackingId: string;
+  }>;
+}
+const steps = [
+  { key: "processed", label: "Processed", icon: "fa-box" },
+  { key: "shipped", label: "Shipped", icon: "fa-truck" },
+  { key: "transit", label: "In Transit", icon: "fa-ship" },
+  { key: "arrived", label: "Arrived", icon: "fa-house-chimney" },
+] as const;
+
+export default async function TrackingPage({ params }: Props) {
+
+    // const shipment = shipments[params.trackingId];
+    // console.log("TRACKING ID: ", shipment)
+
+    const { trackingId } = await params;
+    console.log(trackingId);
+    const shipment = shipments[trackingId];
+
+
+    if (!shipment) {notFound();}
+
+    const currentIndex = steps.findIndex(s => s.key === shipment.currentStatus);
+    const progressWidth = `${(currentIndex/(steps.length-1))*100}%`;
+
   return (
     <>
-<section className="page-header" style={{ backgroundImage: "url('/images/img(10).jpg')" }}>
+        <section className="page-header" style={{ backgroundImage: "url('/images/img(10).jpg')" }}>
               <div className="container page-header-content">
                   <h1 className="page-title">Track Shipment</h1>
                   <div className="breadcrumb">
                       <Link href="/" >Home</Link>
                       <span className="breadcrumb-icon"><i className="fa-solid fa-angle-right"></i></span>
-                      <span>Tracking Alt</span>
+                      <span>Tracking</span>
                   </div>
               </div>
           </section>
@@ -28,7 +58,7 @@ export default function Page() {
                       <div className="col-lg-10">
                           
                           
-                          <div className="tracking-search-alt shadow-sm bg-white p-4 p-md-5 rounded-4 mb-5 text-center position-relative overflow-hidden">
+                          {/* <div className="tracking-search-alt shadow-sm bg-white p-4 p-md-5 rounded-4 mb-5 text-center position-relative overflow-hidden">
                               <div className="position-absolute top-0 end-0 opacity-10 p-4 d-lg-block d-none">
                                   <i className="fa-solid fa-box-open fa-6x text-primary"></i>
                               </div>
@@ -41,7 +71,7 @@ export default function Page() {
                                       <button type="button" className="btn btn-primary px-4 px-md-5 fw-bold" data-hover="Track Now">Track Now</button>
                                   </div>
                               </form>
-                          </div>
+                          </div> */}
       
                           
                           <div className="tracking-result-alt bg-white shadow-sm rounded-4 overflow-hidden">
@@ -49,19 +79,38 @@ export default function Page() {
                               <div className="result-header bg-primary text-white p-4 d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
                                   <div>
                                       <p className="mb-1 text-white-50 small text-uppercase tracking-widest">Tracking Number</p>
-                                      <h3 className="mb-0 text-white">#CRGZ-8829100</h3>
+                                      <h3 className="mb-0 text-white">#{shipment.trackingId}</h3>
                                   </div>
                                   <div className="text-md-end">
                                       <p className="mb-1 text-white-50 small text-uppercase tracking-widest">Expected Delivery</p>
-                                      <h3 className="h4-style mb-0 text-white"><i className="fa-regular fa-calendar-check me-2"></i>Oct 28, 2026</h3>
+                                      <h3 className="h4-style mb-0 text-white"><i className="fa-regular fa-calendar-check me-2"></i>{shipment.expectedDelivery}</h3>
                                   </div>
                               </div>
       
                               
                               <div className="p-4 p-md-5">
                                   
-                                  
-                                  <div className="progress-track-alt mb-5 pb-4 border-bottom">
+                                <div className="progress-track-alt mb-5 pb-4 border-bottom">
+                                    <div className="d-flex justify-content-between position-relative">
+                                    
+                                        <div className="progress-line-bg position-absolute top-50 start-0 w-100 bg-light rounded-pill"/>
+                                        <div className="progress-line-active position-absolute top-50 start-0 bg-primary rounded-pill" style={{width:progressWidth}}/>
+                                        {steps.map((step,index)=>{
+                                            const done = index < currentIndex;
+                                            const current = index === currentIndex;
+                                            
+                                            return <div key={step.key} className={`step-item text-center position-relative z-2 ${!done&&!current?"opacity-50":""}`}>
+                                                        <div className={`step-icon rounded-circle d-flex align-items-center justify-content-center mx-auto mb-2 ${ done ? "step-icon-done bg-primary text-white" : current ? "step-icon-current bg-white text-primary" : "bg-light text-muted"}`}>
+                                                            <i className={`fa-solid ${done?"fa-check":step.icon}`}/>
+                                                        </div>
+                                                        <span className={`step-label fw-bold small ${current?"text-primary":""}`}>{step.label}</span>
+                                                    </div>
+                                        })}
+
+                                    </div>
+                                </div>
+
+                                  {/* <div className="progress-track-alt mb-5 pb-4 border-bottom">
                                       <div className="d-flex justify-content-between position-relative">
                                           
                                           <div className="progress-line-bg position-absolute top-50 start-0 w-100 bg-light rounded-pill"></div>
@@ -97,7 +146,7 @@ export default function Page() {
                                               <span className="step-label fw-bold d-block small">Arrived</span>
                                           </div>
                                       </div>
-                                  </div>
+                                  </div> */}
       
                                   <div className="row g-5">
                                       
@@ -110,7 +159,7 @@ export default function Page() {
                                                   </div>
                                                   <div>
                                                       <small className="text-muted d-block lh-1">Origin</small>
-                                                      <strong className="text-dark">Shanghai, China</strong>
+                                                      <strong className="text-dark">{shipment.origin}</strong>
                                                   </div>
                                               </div>
                                               <div className="d-flex align-items-center mb-3">
@@ -119,7 +168,7 @@ export default function Page() {
                                                   </div>
                                                   <div>
                                                       <small className="text-muted d-block lh-1">Destination</small>
-                                                      <strong className="text-dark">Jakarta, Indonesia</strong>
+                                                      <strong className="text-dark">{shipment.destination}</strong>
                                                   </div>
                                               </div>
                                               <div className="d-flex align-items-center mb-3">
@@ -128,7 +177,7 @@ export default function Page() {
                                                   </div>
                                                   <div>
                                                       <small className="text-muted d-block lh-1">Weight</small>
-                                                      <strong className="text-dark">2,500 KG</strong>
+                                                      <strong className="text-dark">{shipment.weight}</strong>
                                                   </div>
                                               </div>
                                           </div>
@@ -139,8 +188,27 @@ export default function Page() {
                                           <h3 className="h5-style mb-4 ps-3">Tracking History</h3>
                                           <div className="history-list-alt ps-3">
                                               
-                                              
-                                              <div className="history-item d-flex mb-4 position-relative">
+                                            {shipment.history.map((item, index) => (
+                                                <div key={index} className="history-item d-flex mb-4 position-relative">
+                                                    <div className="history-time text-end me-3 flex-shrink-0">
+                                                        <strong className={`d-block ${index===0 ?"text-primary":"text-dark"}`}>
+                                                            {item.time}
+                                                        </strong>
+                                                        <small className="text-muted">{item.date}</small>
+                                                    </div>
+                                                    <div className="history-dot position-relative me-4">
+                                                        <div className={`${index===0?"history-dot-active bg-primary":"history-dot-pending bg-secondary"} rounded-circle border border-3 border-white`}/>
+                                                         <div className={`${index===0?"history-line-active bg-primary":"history-line-pending bg-secondary"} position-absolute opacity-25`}></div>
+                                                    </div>
+                                                    <div className="history-text">
+                                                        <h6 className="mb-1 text-dark">{item.title}</h6>
+                                                        <p className="mb-0 text-muted small">{item.description}</p>
+                                                        {item.badge && <span className="badge bg-light text-primary">{item.badge}</span>}
+                                                    </div>
+                                                </div>
+                                            ))}
+
+                                              {/* <div className="history-item d-flex mb-4 position-relative">
                                                   <div className="history-time text-end me-3 flex-shrink-0">
                                                       <strong className="d-block text-primary">11:00</strong>
                                                       <small className="text-muted">Oct 24</small>
@@ -185,7 +253,11 @@ export default function Page() {
                                                       <h6 className="mb-1 text-dark">Package Received</h6>
                                                       <p className="mb-0 text-muted small">Shipment received at Shanghai Origin Facility.</p>
                                                   </div>
-                                              </div>
+                                              </div> */}
+
+
+
+
       
                                           </div>
                                       </div>
