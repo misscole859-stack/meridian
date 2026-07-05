@@ -7,7 +7,7 @@ import { shipments } from "../data";
 
 
 export const metadata: Metadata = {
-  title: "Track Shipment - Cargonz Logistics",
+  title: "Track Shipment - Meridian Logistics",
   description: "Cargonz - Transportation & Logistics NextJs Template",
 };
 
