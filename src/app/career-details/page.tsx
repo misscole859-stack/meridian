@@ -3,8 +3,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Careers Cargonz Logistics",
-  description: "Cargonz - Transportation & Logistics NextJs Template",
+  title: "Meridian Global Logistics",
+  description: "Meridian Global - Transportation & Logistics",
 };
 
 export default function Page() {
@@ -33,7 +33,7 @@ export default function Page() {
                           <div className="mb-5">
                               <span className="badge bg-primary px-3 py-2 text-uppercase tracking-widest mb-3">Full Time</span>
                               <h2 className="mb-4">Role Overview</h2>
-                              <p className="mb-4">As a Senior Logistics Coordinator at Cargonz, you will play a critical role in managing and optimizing our daily transport operations. You will be responsible for ensuring that all shipments are planned, executed, and tracked efficiently, while maintaining the highest standards of customer satisfaction and operational excellence.</p>
+                              <p className="mb-4">As a Senior Logistics Coordinator at Meridian Global, you will play a critical role in managing and optimizing our daily transport operations. You will be responsible for ensuring that all shipments are planned, executed, and tracked efficiently, while maintaining the highest standards of customer satisfaction and operational excellence.</p>
                               <p>We are looking for a proactive problem-solver who thrives in a fast-paced environment and has a deep understanding of cross-border logistics, documentation, and supply chain dynamics.</p>
                           </div>
       

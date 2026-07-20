@@ -3,8 +3,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Land Transport Details - Cargonz Logistics",
-  description: "Cargonz - Transportation & Logistics NextJs Template",
+  title: "Meridian Global Logistics",
+  description: "Meridian Global - Transportation & Logistics",
 };
 
 export default function Page() {
@@ -90,7 +90,7 @@ export default function Page() {
                           <div className="service-detail-content">
                               <h2 className="mb-4">Land Transport Services</h2>
                               <p>Our Land Transport services provide flexible, reliable, and efficient overland shipping solutions. Whether moving cargo across the city or across borders, our extensive fleet of trucks and network of partners ensures your goods arrive safely and on time. We offer both Full Truck Load (FTL) and Less than Truck Load (LTL) options.</p>
-                              <p>Cargonz connects major economic hubs with remote locations, providing a seamless door-to-door delivery experience. Our modern fleet is equipped with GPS tracking, ensuring total visibility of your shipment throughout its journey.</p>
+                              <p>Meridian Global connects major economic hubs with remote locations, providing a seamless door-to-door delivery experience. Our modern fleet is equipped with GPS tracking, ensuring total visibility of your shipment throughout its journey.</p>
                               
                               <div className="row my-5">
                                   <div className="col-md-6 mb-4 mb-md-0">

@@ -3,8 +3,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Us - Cargonz Logistics",
-  description: "Cargonz - Transportation & Logistics NextJs Template",
+  title: "About Us - Meridian Global",
+  description: "Meridian Global- Transportation & Logistics",
 };
 
 export default function Page() {
@@ -27,7 +27,7 @@ export default function Page() {
                   <div className="row align-items-stretch">
                       <div className="col-lg-6 mb-5 mb-lg-0">
                           <div className="about-image-col">
-                              <Image src="/images/img(7).jpg" alt="About Cargonz" className="about-image"  unoptimized width={1920} height={1080} sizes="100vw" />
+                              <Image src="/images/img(7).jpg" alt="About Meridian" className="about-image"  unoptimized width={1920} height={1080} sizes="100vw" />
                               <div className="year-badge">
                                   <span>25</span>
                                   Years Exp
@@ -37,7 +37,7 @@ export default function Page() {
                       <div className="col-lg-6 ps-lg-5">
                           <span className="section-label no-line">Who We Are</span>
                           <h2 className="section-title">We Are Logistics & Transport Company</h2>
-                          <p className="section-description mb-4">Cargonz is a global leader in logistics and supply chain management. Since our inception in 1998, we have been dedicated to providing innovative and reliable transportation solutions to businesses of all sizes.</p>
+                          <p className="section-description mb-4">Meridian Global is a global leader in logistics and supply chain management. Since our inception in 1998, we have been dedicated to providing innovative and reliable transportation solutions to businesses of all sizes.</p>
                           <p className="mb-4">Our mission is to simplify global trade by offering seamless, efficient, and cost-effective logistics services. We believe in building long-term partnerships with our clients based on trust and transparency.</p>
                           
                           <ul className="check-list dark-text">

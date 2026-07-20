@@ -43,7 +43,7 @@ export default function Header() {
                 <span className="topbar-divider"></span>
                 <span className="topbar-item topbar-phone">
                   <i className="fa-solid fa-phone"></i>
-                  <span>+62 812-9000-2211</span>
+                  <span>+32-460230567</span>
                 </span>
               </div>
             </div>
@@ -90,7 +90,7 @@ export default function Header() {
                     <li><Link href="/about">About Us</Link></li>
                     <li><Link href="/our-fleet">Our Fleet</Link></li>
                     <li><Link href="/team">Team</Link></li>
-                    <li><Link href="/careers">Careers</Link></li>
+                    {/* <li><Link href="/careers">Careers</Link></li> */}
                     <li><Link href="/faq">FAQ</Link></li>
                   </ul>
                 </li>
@@ -151,18 +151,18 @@ export default function Header() {
             <i className="fa fa-map-marker"></i>
             <div>
               <strong>Address</strong>
-              123 Logistics Blvd, Jakarta
+              Brucargo Brussels Airport, Belgium
             </div>
           </div>
           <div className="contact-info-item mb-4">
             <i className="fa fa-envelope"></i>
             <div>
               <strong>Email</strong>
-              info@cargonz.com
+              support@meridianglobal.delivery
             </div>
           </div>
 
-          <h2 className="mb-3 h5-style">About Cargonz</h2>
+          <h2 className="mb-3 h5-style">About Meridian</h2>
           <p className="mb-4">We are a leading logistics provider committed to delivering excellence in every shipment. Trust us to move your business forward.</p>
 
           <div className="social-icons-group">

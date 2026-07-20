@@ -3,8 +3,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact Us - Cargonz Logistics",
-  description: "Cargonz - Transportation & Logistics NextJs Template",
+  title: "Contact Us - Meridian Global Logistics",
+  description: "Meridian Global - Transportation & Logistics",
 };
 
 export default function Page() {
@@ -24,7 +24,7 @@ export default function Page() {
           
           <section className="map-section section-padding pb-0">
               <div className="container">
-                <iframe className="contact-map-iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126920.24097834445!2d106.759478!3d-6.229728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e945e34b9d%3A0x5371bf0fdad786a2!2sJakarta%2C%20Special%20Capital%20Region%20of%20Jakarta!5e0!3m2!1sen!2sid!4v1709900000000!5m2!1sen!2sid" allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
+                <iframe className="contact-map-iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2515.9826482219423!2d4.455061376584196!3d50.90553717168256!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c3dd0cd349086b%3A0x4870ad5e54da3c79!2sBrucargo!5e0!3m2!1sen!2sng!4v1784574633933!5m2!1sen!2sng" allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
               </div>
           </section>
       
@@ -39,21 +39,21 @@ export default function Page() {
                                   <i className="fa-solid fa-location-dot"></i>
                                   <div>
                                       <strong>Office</strong>
-                                      123 Logistics Blvd, Jakarta, Indonesia
+                                      Brucargo Brussels Airport, Belgium
                                   </div>
                               </div>
                               <div className="contact-info-item mb-3">
                                   <i className="fa-solid fa-phone"></i>
                                   <div>
                                       <strong>Phone</strong>
-                                      +62 812-9000-2211
+                                      +32-460230567
                                   </div>
                               </div>
                               <div className="contact-info-item mb-4">
                                   <i className="fa-solid fa-envelope"></i>
                                   <div>
                                       <strong>Email</strong>
-                                      info@cargonz.com
+                                      support@meridianglobal.delivery
                                   </div>
                               </div>
                               <h3 className="mb-3 h5-style">Working Hours</h3>

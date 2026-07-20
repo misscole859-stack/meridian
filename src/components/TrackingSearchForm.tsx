@@ -31,7 +31,7 @@ export default function TrackingSearchForm() {
         <input
           type="text"
           className="form-control border-0 px-3 shadow-none"
-          placeholder="Tracking Number (e.g. CRGZ-8829100)"
+          placeholder="Tracking Number (e.g. AAA-1234567)"
           value={trackingId}
           onChange={(e) => setTrackingId(e.target.value)}
         />

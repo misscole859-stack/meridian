@@ -3,8 +3,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Customs Clearance Details - Cargonz Logistics",
-  description: "Cargonz - Transportation & Logistics NextJs Template",
+  title: "Meridian Global Logistics",
+  description: "Meridian Global - Transportation & Logistics",
 };
 
 export default function Page() {
@@ -90,7 +90,7 @@ export default function Page() {
                           <div className="service-detail-content">
                               <h2 className="mb-4">Customs Clearance Services</h2>
                               <p>Navigating the complex world of customs regulations requires expertise and precision. Our licensed customs brokers ensure your shipments comply with all import and export laws, minimizing delays and avoiding costly penalties. We handle the paperwork so you can focus on your business.</p>
-                              <p>Cargonz stays up-to-date with the latest trade regulations and tariff schedules. Whether you are shipping commercial goods, personal effects, or restricted items, we provide the guidance you need for smooth cross-border transactions.</p>
+                              <p>Meridian Global stays up-to-date with the latest trade regulations and tariff schedules. Whether you are shipping commercial goods, personal effects, or restricted items, we provide the guidance you need for smooth cross-border transactions.</p>
                               
                               <div className="row my-5">
                                   <div className="col-md-6 mb-4 mb-md-0">

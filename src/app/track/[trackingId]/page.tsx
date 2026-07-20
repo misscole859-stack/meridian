@@ -8,7 +8,7 @@ import { shipments } from "../data";
 
 export const metadata: Metadata = {
   title: "Track Shipment - Meridian Logistics",
-  description: "Cargonz - Transportation & Logistics NextJs Template",
+  description: "Meridian Gloabal - Transportation & Logistics",
 };
 
 interface Props {

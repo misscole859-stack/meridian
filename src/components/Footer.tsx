@@ -19,7 +19,7 @@ export default function Footer() {
           <div className="container">
             <div className="footer-grid">
               <div className="footer-col footer-about">
-                <h3 className="footer-title">About Cargonz</h3>
+                <h3 className="footer-title">About Meridian</h3>
                 <p className="footer-desc">
                   We are a leading logistics provider committed to delivering excellence in every shipment. Trust us to move
                   your business forward with reliability and care.
@@ -51,9 +51,6 @@ export default function Footer() {
                         <Link href="/team">Our Team</Link>
                       </li>
                       <li>
-                        <Link href="/careers">Careers</Link>
-                      </li>
-                      <li>
                         <Link href="/faq">FAQ</Link>
                       </li>
                     </>
@@ -63,7 +60,7 @@ export default function Footer() {
                         <Link href="/services">Our Services</Link>
                       </li>
                       <li>
-                        <Link href="/tracking">Track Shipment</Link>
+                        <Link href="/track">Track Shipment</Link>
                       </li>
                       <li>
                         <Link href="/blog">News & Blog</Link>
@@ -99,13 +96,13 @@ export default function Footer() {
                 <h3 className="footer-title">Contact Us</h3>
                 <ul className="footer-links">
                   <li>
-                    <i className="fa-solid fa-location-dot"></i> 123 Logistics Blvd, Jakarta, ID
+                    <i className="fa-solid fa-location-dot"></i> Brucargo Brussels Airport, Belgium
                   </li>
                   <li>
-                    <i className="fa-solid fa-phone"></i> +62 812-9000-2211
+                    <i className="fa-solid fa-phone"></i> +32-460230567
                   </li>
                   <li>
-                    <i className="fa-solid fa-envelope"></i> info@cargonz.com
+                    <i className="fa-solid fa-envelope"></i> support@meridianglobal .delivery
                   </li>
                   <li>
                     <i className="fa-regular fa-clock"></i> Mon - Sat: 08:00 - 18:00
@@ -118,7 +115,7 @@ export default function Footer() {
         <div className="footer-bottom">
           <div className="container">
             <p>
-              &copy; 2026 Cargonz Logistics. All rights reserved. <Link href="/faq">Privacy Policy</Link> |{" "}
+              &copy; 2026 Meridian Global. All rights reserved. <Link href="/faq">Privacy Policy</Link> |{" "}
               <Link href="/faq">Terms of Service</Link>
             </p>
           </div>

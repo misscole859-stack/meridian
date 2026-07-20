@@ -3,8 +3,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Air Cargo Details - Cargonz Logistics",
-  description: "Cargonz - Transportation & Logistics NextJs Template",
+  title: "Meridian Global Logistics",
+  description: "Meridian Global - Transportation & Logistics",
 };
 
 export default function Page() {
@@ -90,7 +90,7 @@ export default function Page() {
                           <div className="service-detail-content">
                               <h2 className="mb-4">Air Cargo Services</h2>
                               <p>When time is of the essence, Air Cargo is the solution. We offer fast, reliable, and secure air freight services to major destinations worldwide. Whether you are shipping perishable goods, hazardous materials, or high-value cargo, our air freight solutions ensure your goods arrive on time and in perfect condition.</p>
-                              <p>Cargonz partners with leading airlines to provide competitive rates and flexible scheduling. From airport-to-airport to door-to-door delivery, we handle every aspect of your air shipment with precision and care.</p>
+                              <p>Meridian Global partners with leading airlines to provide competitive rates and flexible scheduling. From airport-to-airport to door-to-door delivery, we handle every aspect of your air shipment with precision and care.</p>
                               
                               <div className="row my-5">
                                   <div className="col-md-6 mb-4 mb-md-0">

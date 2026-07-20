@@ -1,10 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import HomeTrackingForm from "@/components/HomeTrackingForm";
 
 export const metadata: Metadata = {
-  title: "Cargonz - Premium Global Logistics",
-  description: "Cargonz - Transportation & Logistics NextJs Template",
+  title: "Meridian Global - Premium Global Logistics",
+  description: "Meridian Global - Transportation & Logistics",
 };
 
 export default function Page() {
@@ -83,12 +84,13 @@ export default function Page() {
                           <h2 className="track-title">Track Your Order</h2>
                           <p className="track-subtitle">Enter your Track Id For Instant Search</p>
                           
-                          <form className="track-form">
+                          {/* <form className="track-form">
                               <div className="input-group">
                                   <input type="text" placeholder="Tracking ID" className="track-input" />
                                   <button type="submit" className="track-btn"><i className="fa-solid fa-magnifying-glass"></i></button>
                               </div>
-                          </form>
+                          </form> */}
+                          <HomeTrackingForm />
                           
                           <div className="track-socials">
                               <a href="#"><i className="fa-brands fa-twitter"></i></a>
@@ -277,7 +279,7 @@ export default function Page() {
                                           <span className="author-pos">Supply Chain Manager</span>
                                       </div>
                                   </div>
-                                  <p className="testimonial-text">"Cargonz helped us streamline international shipments with clear communication and reliable ETAs. The tracking updates are accurate, and deliveries consistently arrive on schedule."</p>
+                                  <p className="testimonial-text">"Meridian Global helped us streamline international shipments with clear communication and reliable ETAs. The tracking updates are accurate, and deliveries consistently arrive on schedule."</p>
                               </div>
                           </div>
                           
@@ -291,7 +293,7 @@ export default function Page() {
                                           <span className="author-pos">E-commerce Owner</span>
                                       </div>
                                   </div>
-                                  <p className="testimonial-text">"Our weekly deliveries are smoother since switching to Cargonz. Their team handles pickup, documentation, and last-mile coordination without surprises, and support is always responsive."</p>
+                                  <p className="testimonial-text">"Our weekly deliveries are smoother since switching to Meridian. Their team handles pickup, documentation, and last-mile coordination without surprises, and support is always responsive."</p>
                               </div>
                           </div>
                           
@@ -319,7 +321,7 @@ export default function Page() {
                                           <span className="author-pos">Supply Chain Manager</span>
                                       </div>
                                   </div>
-                                  <p className="testimonial-text">"Cargonz helped us streamline international shipments with clear communication and reliable ETAs. The tracking updates are accurate, and deliveries consistently arrive on schedule."</p>
+                                  <p className="testimonial-text">"Meridian Global helped us streamline international shipments with clear communication and reliable ETAs. The tracking updates are accurate, and deliveries consistently arrive on schedule."</p>
                               </div>
                           </div>
                           
@@ -333,7 +335,7 @@ export default function Page() {
                                           <span className="author-pos">E-commerce Owner</span>
                                       </div>
                                   </div>
-                                  <p className="testimonial-text">"Our weekly deliveries are smoother since switching to Cargonz. Their team handles pickup, documentation, and last-mile coordination without surprises, and support is always responsive."</p>
+                                  <p className="testimonial-text">"Our weekly deliveries are smoother since switching to Meridian Global. Their team handles pickup, documentation, and last-mile coordination without surprises, and support is always responsive."</p>
                               </div>
                           </div>
                           

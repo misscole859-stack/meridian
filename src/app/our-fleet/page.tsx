@@ -3,8 +3,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Our Fleet - Cargonz Logistics",
-  description: "Cargonz - Transportation & Logistics NextJs Template",
+  title: "Our Fleet - Meridian Global Logistics",
+  description: "Meridian Global - Transportation & Logistics",
 };
 
 export default function Page() {
@@ -25,7 +25,7 @@ export default function Page() {
               <div className="container-fluid">
                   <div className="row">
                       <div className="col-lg-6 px-0 fleet-hero-media-col">
-                          <Image src="/images/img(11).jpg" alt="Cargonz Fleet" className="img-fluid fleet-hero-image"  unoptimized width={1920} height={1080} sizes="100vw" />
+                          <Image src="/images/img(11).jpg" alt="Meridian Global Fleet" className="img-fluid fleet-hero-image"  unoptimized width={1920} height={1080} sizes="100vw" />
                       </div>
                       <div className="col-lg-6 px-0">
                           <div className="fleet-hero-content-col m-5">

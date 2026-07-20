@@ -3,8 +3,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Warehousing Details - Cargonz Logistics",
-  description: "Cargonz - Transportation & Logistics NextJs Template",
+  title: "Meridian Global Logistics",
+  description: "Meridian Global - Transportation & Logistics",
 };
 
 export default function Page() {
@@ -90,7 +90,7 @@ export default function Page() {
                           <div className="service-detail-content">
                               <h2 className="mb-4">Warehousing Solutions</h2>
                               <p>Our state-of-the-art warehousing facilities provide safe, secure, and flexible storage options for your inventory. Located near major ports and transport hubs, our warehouses are designed to streamline your supply chain. We offer both short-term and long-term storage solutions, including temperature-controlled areas for sensitive goods.</p>
-                              <p>Cargonz goes beyond simple storage. Our inventory management systems give you real-time visibility of your stock, and our value-added services like picking, packing, and labeling help prepare your goods for final distribution.</p>
+                              <p>Meridian Global goes beyond simple storage. Our inventory management systems give you real-time visibility of your stock, and our value-added services like picking, packing, and labeling help prepare your goods for final distribution.</p>
                               
                               <div className="row my-5">
                                   <div className="col-md-6 mb-4 mb-md-0">

@@ -3,8 +3,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Ocean Freight Details - Cargonz Logistics",
-  description: "Cargonz - Transportation & Logistics NextJs Template",
+  title: "Meridian Globals - Logistics",
+  description: "Meridian Global - Transportation & Logistics",
 };
 
 export default function Page() {
@@ -90,7 +90,7 @@ export default function Page() {
                           <div className="service-detail-content">
                               <h2 className="mb-4">Ocean Freight Services</h2>
                               <p>Ocean freight is the most common mode of transport that importers and exporters use. In fact, a full 90% of everything is shipped by ocean freight and sea freight. The other modes of transport (courier, air freight, express) are all faster, but they are also more expensive. Smaller shipments, and products with a high value, are often shipped by these other modes.</p>
-                              <p>Cargonz provides a highly efficient network for all your International Ocean Freight needs. It delivers cargo across all major global routes and to key inland destinations. We offer a comprehensive range of FCL (Full Container Load) and LCL (Less than Container Load) services.</p>
+                              <p>Meridian Global provides a highly efficient network for all your International Ocean Freight needs. It delivers cargo across all major global routes and to key inland destinations. We offer a comprehensive range of FCL (Full Container Load) and LCL (Less than Container Load) services.</p>
                               
                               <div className="row my-5">
                                   <div className="col-md-6 mb-4 mb-md-0">

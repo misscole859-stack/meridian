@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 import TrackingSearchForm from "@/components/TrackingSearchForm";
 
 export const metadata: Metadata = {
-  title: "Track Shipment - Cargonz Logistics",
-  description: "Cargonz - Transportation & Logistics NextJs Template",
+  title: "Track Shipment - Meridian Global Logistics",
+  description: "Meridian Global - Transportation & Logistics",
 };
 
 export default function Page() {
