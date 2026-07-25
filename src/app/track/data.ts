@@ -99,11 +99,11 @@ export const shipments: Record<string, Shipment> = {
     "CASD-7938122": {
     trackingId: "CASD-7938122",
 
-    expectedDelivery: "Jul 24, 2026",
+    expectedDelivery: "Jul 28, 2026",
 
     origin: "Brussels, Belgium",
     destination: "San Diego, CA, USA",
-    weight: "1.3 KG",
+    weight: "6.4 KG",
 
     currentStatus: "shipped",
 
@@ -111,14 +111,14 @@ export const shipments: Record<string, Shipment> = {
       {
         title: "Shipment Dispatched",
         description: "Cargo departed Brussels warehouse.",
-        date: "Jul 22",
+        date: "Jul 26",
         time: "12:16",
         icon: "truck",
       },
       {
         title: "Shipment Processed",
         description: "Package processed and ready for dispatch.",
-        date: "Jul 22",
+        date: "Jul 26",
         time: "09:34",
         icon: "ox",
       },
