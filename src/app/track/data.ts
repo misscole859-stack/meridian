@@ -111,14 +111,14 @@ export const shipments: Record<string, Shipment> = {
       {
         title: "Shipment Dispatched",
         description: "Cargo departed Brussels warehouse.",
-        date: "Jul 26",
+        date: "Jul 25",
         time: "12:16",
         icon: "truck",
       },
       {
         title: "Shipment Processed",
         description: "Package processed and ready for dispatch.",
-        date: "Jul 26",
+        date: "Jul 25",
         time: "09:34",
         icon: "ox",
       },
