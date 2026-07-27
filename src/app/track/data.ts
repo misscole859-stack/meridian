@@ -96,6 +96,34 @@ export const shipments: Record<string, Shipment> = {
       },
     ],
   },
+  //   "CASD-7938122": {
+  //   trackingId: "CASD-7938122",
+
+  //   expectedDelivery: "Jul 28, 2026",
+
+  //   origin: "Brussels, Belgium",
+  //   destination: "San Diego, CA, USA",
+  //   weight: "6.4 KG",
+
+  //   currentStatus: "shipped",
+
+  //   history: [
+  //     {
+  //       title: "Shipment Dispatched",
+  //       description: "Cargo departed Brussels warehouse.",
+  //       date: "Jul 25",
+  //       time: "12:16",
+  //       icon: "truck",
+  //     },
+  //     {
+  //       title: "Shipment Processed",
+  //       description: "Package processed and ready for dispatch.",
+  //       date: "Jul 25",
+  //       time: "09:34",
+  //       icon: "ox",
+  //     },
+  //   ],
+  // },
     "CASD-7938122": {
     trackingId: "CASD-7938122",
 
@@ -105,9 +133,23 @@ export const shipments: Record<string, Shipment> = {
     destination: "San Diego, CA, USA",
     weight: "6.4 KG",
 
-    currentStatus: "shipped",
+    currentStatus: "transit",
 
     history: [
+      {
+        title: "Cargo Withheld at Heathrow Airport",
+        description: "Your shipment is temporarily on hold at Heathrow Airport pending customs and security clearance.",
+        date: "Jul 27",
+        time: "14:01",
+        icon: "truck",
+      },
+      {
+        title: "Cargo arrived Heathrow",
+        description: "The shipment has arrived at Heathrow Airport",
+        date: "Jul 27",
+        time: "11:37",
+        icon: "truck",
+      },
       {
         title: "Shipment Dispatched",
         description: "Cargo departed Brussels warehouse.",
