@@ -25,9 +25,6 @@ const steps = [
 
 export default async function TrackingPage({ params }: Props) {
 
-    // const shipment = shipments[params.trackingId];
-    // console.log("TRACKING ID: ", shipment)
-
     const { trackingId } = await params;
     console.log(trackingId);
     const shipment = shipments[trackingId];

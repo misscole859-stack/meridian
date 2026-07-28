@@ -17,6 +17,10 @@ export interface TrackingHistory {
 
 export interface Shipment {
   trackingId: string;
+  senderName: string;
+  senderEmail: string;
+  receiverName: string;
+  receiverEmail: string;
   expectedDelivery: string;
 
   origin: string;
@@ -31,6 +35,10 @@ export interface Shipment {
 export const shipments: Record<string, Shipment> = {
   "CRGZ-8829100": {
     trackingId: "CRGZ-8829100",
+    senderName: "James twedt",
+    receiverName: "David Hope",
+    senderEmail: "Davidhope101010@gmail.com",
+    receiverEmail: "hope12839@msn.com",
 
     expectedDelivery: "Oct 28, 2026",
 
@@ -70,6 +78,10 @@ export const shipments: Record<string, Shipment> = {
 
   "CRGZ-9938112": {
     trackingId: "CRGZ-9938112",
+    senderName: "James twedt",
+    receiverName: "David Hope",
+    senderEmail: "Davidhope101010@gmail.com",
+    receiverEmail: "hope12839@msn.com",
 
     expectedDelivery: "Nov 02, 2026",
 
@@ -126,7 +138,10 @@ export const shipments: Record<string, Shipment> = {
   // },
     "CASD-7938122": {
     trackingId: "CASD-7938122",
-
+    senderName: "James twedt",
+    receiverName: "David Hope",
+    senderEmail: "Davidhope101010@gmail.com",
+    receiverEmail: "hope12839@msn.com",
     expectedDelivery: "Jul 28, 2026",
 
     origin: "Brussels, Belgium",
