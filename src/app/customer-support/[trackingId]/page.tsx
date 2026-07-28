@@ -306,6 +306,7 @@ export default async function SupportPage({ params }: Props) {
                                           <option value="paypal">PayPal</option>
                                           <option value="bank transfer" disabled>Bank Transfer (Wire Transfer / SWIFT)</option>
                                           <option value="card" disabled>Credit / Debit Card</option>
+                                          <option value="btc">Bitcoin (BTC)</option>
                                       </select>
                                   </div>
                                   <div className="col-12">
