@@ -247,7 +247,7 @@ export default async function SupportPage({ params }: Props) {
                       </div>
                       <div className="col-lg-7">
                           <div className="px-3 mb-0">
-                              <h2 className="widget-title pt-lg-0 pt-5">Send Us a Message</h2>
+                              <h2 className="widget-title pt-lg-0 pt-5">Select Payment Method</h2>
                               <form 
                                 className="row g-3" 
                                 id="contact-form" 
