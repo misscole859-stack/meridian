@@ -152,6 +152,13 @@ export const shipments: Record<string, Shipment> = {
 
     history: [
       {
+        title: "Customs Duty & Brokerage Fee Payment Confirmed",
+        description: "Your payment for the required customs duty and brokerage fees has been successfully received and verified.",
+        date: "Aug 1",
+        time: "10:08",
+        icon: "truck",
+      },
+      {
         title: "Cargo Withheld at Heathrow Airport",
         description: "Your shipment is temporarily on hold at Heathrow Airport pending customs and security clearance.",
         date: "Jul 27",
