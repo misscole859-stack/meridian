@@ -142,7 +142,7 @@ export const shipments: Record<string, Shipment> = {
     receiverName: "David Hope",
     senderEmail: "Davidhope101010@gmail.com",
     receiverEmail: "hope12839@msn.com",
-    expectedDelivery: "Jul 28, 2026",
+    expectedDelivery: "Aug 06, 2026",
 
     origin: "Brussels, Belgium",
     destination: "San Diego, CA, USA",
