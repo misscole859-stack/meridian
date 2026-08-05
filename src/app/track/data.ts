@@ -152,6 +152,13 @@ export const shipments: Record<string, Shipment> = {
 
     history: [
       {
+        title: "Arrived at Los Angeles Gateway",
+        description: "Your shipment has arrived at Los Angeles International Airport (LAX) and is awaiting processing before being forwarded to its next destination or local distribution facility.",
+        date: "Aug 5",
+        time: "01:24",
+        icon: "truck",
+      },
+      {
         title: "Customs Duty & Brokerage Fee Payment Confirmed",
         description: "Your payment for the required customs duty and brokerage fees has been successfully received and verified.",
         date: "Aug 1",
