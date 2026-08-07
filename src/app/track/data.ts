@@ -142,7 +142,7 @@ export const shipments: Record<string, Shipment> = {
     receiverName: "David Hope",
     senderEmail: "Davidhope101010@gmail.com",
     receiverEmail: "hope12839@msn.com",
-    expectedDelivery: "Aug 06, 2026",
+    expectedDelivery: "Aug 08, 2026",
 
     origin: "Brussels, Belgium",
     destination: "San Diego, CA, USA",
@@ -151,6 +151,13 @@ export const shipments: Record<string, Shipment> = {
     currentStatus: "transit",
 
     history: [
+      {
+        title: "U.S. Customs Clearance Pending",
+        description: "Shipment has arrived at Los Angeles International Airport (LAX) and is currently undergoing U.S. customs clearance.",
+        date: "Aug 6",
+        time: "04:58",
+        icon: "truck",
+      },
       {
         title: "Arrived at Los Angeles Gateway",
         description: "Your shipment has arrived at Los Angeles International Airport (LAX) and is awaiting processing before being forwarded to its next destination or local distribution facility.",
