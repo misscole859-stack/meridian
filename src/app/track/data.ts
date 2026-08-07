@@ -153,7 +153,7 @@ export const shipments: Record<string, Shipment> = {
     history: [
       {
         title: "U.S. Customs Clearance Pending",
-        description: "Shipment has arrived at Los Angeles International Airport (LAX) and is currently undergoing U.S. customs clearance.",
+        description: "Shipment at Los Angeles International Airport (LAX) is currently undergoing U.S. customs clearance. The shipment will proceed to San Diego once clearance and any applicable import requirements have been completed.",
         date: "Aug 6",
         time: "04:58",
         icon: "truck",
