@@ -142,7 +142,7 @@ export const shipments: Record<string, Shipment> = {
     receiverName: "David Hope",
     senderEmail: "Davidhope101010@gmail.com",
     receiverEmail: "hope12839@msn.com",
-    expectedDelivery: "Aug 08, 2026",
+    expectedDelivery: "Aug 11, 2026",
 
     origin: "Brussels, Belgium",
     destination: "San Diego, CA, USA",
@@ -151,6 +151,13 @@ export const shipments: Record<string, Shipment> = {
     currentStatus: "transit",
 
     history: [
+      {
+        title: "U.S. Customs Clearance Fee Payment Confirmed",
+        description: "Your payment for the required customs clearance fees has been successfully received and verified.",
+        date: "Aug 09",
+        time: "11:13",
+        icon: "truck",
+      },
       {
         title: "U.S. Customs Clearance Pending",
         description: "Shipment at Los Angeles International Airport (LAX) is currently undergoing U.S. customs clearance. The shipment will proceed to San Diego once clearance and any applicable import requirements have been completed.",
