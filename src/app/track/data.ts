@@ -2,6 +2,7 @@
 
 export type TrackingStatus =
   | "processed"
+  | "pickup"
   | "shipped"
   | "transit"
   | "arrived";
@@ -108,34 +109,64 @@ export const shipments: Record<string, Shipment> = {
       },
     ],
   },
-  //   "CASD-7938122": {
-  //   trackingId: "CASD-7938122",
 
-  //   expectedDelivery: "Jul 28, 2026",
+  "MG-2026-847291": {
+    trackingId: "MG-2026-847291",
+    senderName: "Alexis XJ",
+    receiverName: "Thomas Carl Walstrom",
+    senderEmail: "privategmail900@gmail.com",
+    receiverEmail: "thomaswalstrom808@gmail.com",
+    expectedDelivery: "Pending vessel booking",
+    origin: "Fort Worth, Texas, USA",
+    destination: "Honolulu, Hawaii, USA",
+    currentStatus: "processed",
+    weight: "",
 
-  //   origin: "Brussels, Belgium",
-  //   destination: "San Diego, CA, USA",
-  //   weight: "6.4 KG",
+  // vehicles: [
+  //   {
+  //     vehicle: "2015 Jeep Grand Cherokee",
+  //     colour: "Pearl White",
+  //     condition: "Used - Running",
+  //     status: "collected",
+  //   },
+  //   {
+  //     vehicle: "1978 Jeep Wagoneer",
+  //     colour: "Dark Brown",
+  //     condition: "Used - Running",
+  //     status: "collected",
+  //   },
+  // ],
 
-  //   currentStatus: "shipped",
+  // shippingMethod: "RoRo Shipping",
+  // vehicleCount: 2,
 
-  //   history: [
-  //     {
-  //       title: "Shipment Dispatched",
-  //       description: "Cargo departed Brussels warehouse.",
-  //       date: "Jul 25",
-  //       time: "12:16",
-  //       icon: "truck",
-  //     },
-  //     {
-  //       title: "Shipment Processed",
-  //       description: "Package processed and ready for dispatch.",
-  //       date: "Jul 25",
-  //       time: "09:34",
-  //       icon: "ox",
-  //     },
-  //   ],
-  // },
+    history: [
+      {
+        title: "Vehicle Pickup Completed",
+        description:
+          "Both vehicles were successfully collected from Fort Worth, Texas, and are now in the custody of Meridian Global Logistics.",
+        date: "Dec 22, 2026",
+        time: "10:30",
+        icon: "truck",
+      },
+      {
+        title: "Pickup Arrangements Confirmed",
+        description:
+          "Transportation arrangements were confirmed for two Jeep vehicles scheduled for delivery to Honolulu, Hawaii.",
+        date: "Dec 21, 2026",
+        time: "09:00",
+        icon: "clipboard-check",
+      },
+      {
+        title: "Shipment Request Received",
+        description:
+          "Meridian Global Logistics received the vehicle transportation request initiated by Alexis XJ.",
+        date: "Dec 21, 2026",
+        time: "08:30",
+        icon: "package",
+      },
+    ],
+  },
     "CASD-7938122": {
     trackingId: "CASD-7938122",
     senderName: "James twedt",
